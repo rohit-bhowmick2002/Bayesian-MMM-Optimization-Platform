@@ -117,12 +117,6 @@ streamlit run dashboard/app.py
 
 ---
 
-## 👤 Author
-**[Your Name]**
-*Data Scientist & ML Engineer*
-*   [LinkedIn](https://linkedin.com/in/yourprofile)
-*   [GitHub](https://github.com/yourusername)
-*   [Portfolio](https://yourportfolio.com)
 
 ---
 *Disclaimer: This project uses the DT MART / ElecKart case study dataset as a proxy for enterprise confidential data.*
